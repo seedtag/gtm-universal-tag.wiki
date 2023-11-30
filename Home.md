@@ -16,3 +16,4 @@ Login to your Google Tag Manager account and follow the steps below:
 
 1. Fill in the details provided by Seedtag, then click 'Save'
 
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-fields.png" width=800 />
