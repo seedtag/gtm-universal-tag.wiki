@@ -41,3 +41,25 @@ Login to your Google Tag Manager account and follow the steps below:
     <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tags-summary.png" width=800 />
 
     At the end you need both triggers (Page View and Timer) atached to your tags.
+
+1. You can now integrate gtm tags into your pages by clicking on gtm identifier to show snippet to copy paste
+
+    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-snippet.png" width=800 />
+
+1. Your configuration is ready to be published, you can click on Submit in top right and then on Publish
+
+1. If you want to debug your actual configuration, you can click on Preview
+
+    Then you need to specify one page url where you put gtm snippet
+
+    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-debug.png" width=800 />
+
+    Then click Connect
+
+    You must see a small window indicating that assistant is connected:
+
+    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-assistant-connected.png" width=800 />
+
+    On the debugger page, you can now see if integration is ok and list all gtm events
+
+    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-debugger.png" width=800 />
