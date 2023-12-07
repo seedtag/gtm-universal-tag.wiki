@@ -14,7 +14,7 @@ Login to your Google Tag Manager account and follow the steps below:
 
 1. Confirm adding the template to the workspace by selecting 'Add' after reading the permissions
 
-1. Fill in the details provided by Seedtag, then click 'Save'
+1. Fill in the details provided by Seedtag (Advertiser ID and/or SID), then click 'Save'
 
     <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-fields.png" width=800 />
 
@@ -22,7 +22,7 @@ Login to your Google Tag Manager account and follow the steps below:
 
     You could instantiate one Visit Tag and one Lead Tag.
 
-1.  In order to track qualified visits we need a specific Trigger timer named **seedtag.timer**
+1.  In order to track qualified visits we need a specific Trigger timer 
 
     You can create this timer Trigger by selecting 'Triggers' on the left navigation pane and then 'New'.
 
@@ -31,6 +31,12 @@ Login to your Google Tag Manager account and follow the steps below:
     Set values as seen on following screenshot:
 
     <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-timer.png" width=800 />
+
+    Event name must be set to **seedtag.timer**.
+
+    Interval value must be set to **30000** (30 seconds).
+
+    A Page URL condition must be set to match any page (regex **.\***).
 
 1. Create other triggers to manage your visit and lead pages ('Page View' trigger event type) and link them to Seedtag Universal tag instances
 
@@ -48,18 +54,3 @@ Login to your Google Tag Manager account and follow the steps below:
 
 1. Your configuration is ready to be published, you can click on Submit in top right and then on Publish
 
-1. If you want to debug your actual configuration, you can click on Preview
-
-    Then you need to specify one page url where you put gtm snippet
-
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-debug.png" width=800 />
-
-    Then click Connect
-
-    You must see a small window indicating that assistant is connected:
-
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-assistant-connected.png" width=800 />
-
-    On the debugger page, you can now see if integration is ok and list all gtm events
-
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-debugger.png" width=800 />
