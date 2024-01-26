@@ -1,56 +1,94 @@
 # Seedtag Universal Tag for Google Tag Manager
 
-Login to your Google Tag Manager account and follow the steps below:
+## Introduction
+Google Tag Manager (GTM) allows you to implement Seedtag-universal Tag pixels easily. This article will guide you through adding and configuring the Seedtag tag in GTM in a few simple steps.
 
-1. On the left navigation pane, select 'Tags' then 'New'
+## Configure the Seedtag Tag in Google Tag Manager
+To get started with tracking via Seedtag, you'll need to create the necessary tags in GTM. Seedtag - Universal Tag, supports both Visit and Lead tags.
 
-1. Name the tag, and click the 'Tag Configuration' box
 
-1. Select 'Discover more tag types in the Community Template Gallery'
+### Add the Seedtag Universal Tag in GTM
 
-1. Search for 'seedtag' in the top right search bar
+Navigate to the Templates section in GTM.
 
-1. Select 'Seedtag universal Tag' and click on 'Add to workspace'
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-template-gallery.png" width=800 />
 
-1. Confirm adding the template to the workspace by selecting 'Add' after reading the permissions
+In the Tag Templates section, click "Search Gallery" to find the Seedtag - Universal Tag.
 
-1. Fill in the details provided by Seedtag (Advertiser ID and/or SID), then click 'Save'
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-search-template.png" width=800 />
 
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-fields.png" width=800 />
+Click "Add to workspace" to install the Seedtag template.
 
-    We can manage two types of event: **Visit** and **Lead**
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-add-template.png" width=800 />
 
-    You could instantiate one Visit Tag and one Lead Tag.
+### Configure the Visit Pixel Tag
 
-1.  In order to track qualified visits we need a specific Trigger timer 
+Create a new tag by navigating to the “Tags” section and clicking "New".
 
-    You can create this timer Trigger by selecting 'Triggers' on the left navigation pane and then 'New'.
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-create-template.png" width=800 />
 
-    Set a name, click the 'Trigger Configuration' box and choose 'Timer' trigger type.
+Select the Seedtag - Universal Tag for your tag configuration.
 
-    Set values as seen on following screenshot:
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-select-template.png" width=800 />
 
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-timer.png" width=800 />
+Enter your unique Advertiser ID.  Set the type to "Visit" for tracking visits across all pages.
 
-    Event name must be set to **seedtag.timer**.
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-set-adv.png" width=800 />
 
-    Interval value must be set to **30000** (30 seconds).
+**Note**: Please check with your support representative for your **Advertiser ID**
 
-    A Page URL condition must be set to match any page (regex **.\***).
+Set up the trigger for the Visit tag by choosing 'All Pages' (Page View trigger) to ensure it fires on all page views.
 
-1. Create other triggers to manage your visit and lead pages ('Page View' trigger event type) and link them to Seedtag Universal tag instances
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-visit-trigger.png" width=800 />
 
-    In the following screenshot, the Visit Tag has two triggers (the 30s timer created in step above and an Page View trigger triggering on all pages).
+We need to setup an additional trigger to track Qualified visits. A qualified visit is when the user stays on the website for 30 seconds.
 
-    The Lead pages Page View trigger triggers only on some pages.
+You can create this timer Trigger by selecting 'Triggers' on the left navigation pane and then 'New'.
 
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tags-summary.png" width=800 />
+Set a name, click the 'Trigger Configuration' box and choose 'Timer' trigger type.
 
-    At the end you need both triggers (Page View and Timer) atached to your tags.
+Set values as seen on following screenshot:
 
-1. You can now integrate gtm tags into your pages by clicking on gtm identifier to show snippet to copy paste
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-timer.png" width=800 />
 
-    <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-snippet.png" width=800 />
+Event name must be set to **seedtag.timer**.
 
-1. Your configuration is ready to be published, you can click on Submit in top right and then on Publish
+Interval value must be set to **30000** (30 seconds).
 
+A Page URL condition must be set to match any page (regex **.\***).
+
+### Configure the Lead Pixel Tag
+
+Follow the same steps as for the Visit Pixel but set the tag type to "Lead".
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-lead.png" width=800 />
+
+Define a specific trigger that corresponds to the advertiser's definition of a lead event, such as a form submission. If you don’t already have a trigger for the lead event, Create a new trigger for the Lead event.
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-lead-trigger.png" width=800 />
+
+Choose from the available options that match your needs for the Lead event trigger.
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-lead-trigger-choose.png" width=800 />
+
+Assign the created trigger to your Lead tag.
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-lead-trigger-assign.png" width=800 />
+
+No need to to create a new Time trigger instance, you can assign the one created in Visit steps to your Lead Tag.
+
+Save the Lead tag.
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-lead-trigger-save.png" width=800 />
+
+### Deploy configured tags
+
+You can now integrate your tags into your pages by clicking on gtm identifier to show snippet to copy paste
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-snippet.png" width=800 />
+
+Your configuration is ready to be published, you can click on Submit in top right and then on Publish.
+
+## Support and Troubleshooting
+For support and troubleshooting, reach out to the Seedtag support team for assistance.
+performance@seedtag.com
