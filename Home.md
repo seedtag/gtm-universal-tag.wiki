@@ -57,7 +57,7 @@ Interval value must be set to **30000** (30 seconds).
 
 A Page URL condition must be set to match any page (regex **.\***).
 
-You must add the two triggers on the visit tag:
+You must add the two triggers on the visit tag to track both visits and quailified visits:
 
 <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-visit.png" width=800 />
 
