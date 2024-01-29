@@ -57,6 +57,10 @@ Interval value must be set to **30000** (30 seconds).
 
 A Page URL condition must be set to match any page (regex **.\***).
 
+You must add the two triggers on the visit tag:
+
+<img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-visit.png" width=800 />
+
 ### Configure the Lead Pixel Tag
 
 Follow the same steps as for the Visit Pixel but set the tag type to "Lead".
