@@ -31,11 +31,11 @@ Select the Seedtag - Universal Tag for your tag configuration.
 
 <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-select-template.png" width=800 />
 
-Enter your unique Advertiser ID.  Set the type to "Visit" for tracking visits across all pages.
+Enter your Pixel identifier.  Set the type to "Visit" for tracking visits across all pages.
 
 <img src="https://github.com/seedtag/gtm-universal-tag/wiki/images/gtm-tag-set-adv.png" width=800 />
 
-**Note**: Please check with your support representative for your **Advertiser ID**
+**Note**: Please check with your support representative for your **Pixel ID**
 
 Set up the trigger for the Visit tag by choosing 'All Pages' (Page View trigger) to ensure it fires on all page views.
 
